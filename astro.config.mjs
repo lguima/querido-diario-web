@@ -8,6 +8,18 @@ import { defineConfig, fontProviders } from 'astro/config';
 export default defineConfig({
 	site: 'https://example.com',
 	integrations: [mdx(), sitemap()],
+  i18n: {
+    locales: ["es", "en", "pt-br"],
+    defaultLocale: "pt-br",
+    /* fallback: {
+      es: "pt-br",
+      en: "pt-br",
+    }, */
+    routing: {
+      prefixDefaultLocale: false,
+      // fallbackType: "rewrite"
+    }
+  },
 	fonts: [
 		{
 			provider: fontProviders.local(),
