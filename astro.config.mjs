@@ -3,11 +3,13 @@
 import mdx from '@astrojs/mdx';
 import sitemap from '@astrojs/sitemap';
 import tailwindcss from "@tailwindcss/vite";
+import { loadEnv } from 'vite';
 import { defineConfig, fontProviders } from 'astro/config';
 
-// https://astro.build/config
+const { WEBSITE_URL } = loadEnv(process.env.NODE_ENV || 'development', process.cwd(), "");
+
 export default defineConfig({
-	site: 'https://example.com',
+	site: WEBSITE_URL ?? "https://queridodiario.ok.org.br",
   vite: {
     plugins: [tailwindcss()],
   },
