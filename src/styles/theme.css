@@ -33,6 +33,7 @@
   --sidebar-accent-foreground: oklch(1.0000 0 0);
   --sidebar-border: oklch(0.3861 0.1657 314.5602);
   --sidebar-ring: oklch(0.7637 0.1751 61.8828);
+  --font-display: "Baloo 2 Variable", sans-serif;
   --font-sans: Roboto, ui-sans-serif, sans-serif, system-ui;
   --font-serif: Merriweather, ui-serif, serif;
   --font-mono: Roboto Mono, ui-monospace, monospace;
@@ -88,6 +89,7 @@
   --sidebar-accent-foreground: oklch(0.8871 0.0100 125.6938);
   --sidebar-border: oklch(0.3033 0.0796 316.3267);
   --sidebar-ring: oklch(0.7739 0.1717 64.4001);
+  --font-display: "Baloo 2 Variable", sans-serif;
   --font-sans: Roboto, ui-sans-serif, sans-serif, system-ui;
   --font-serif: Merriweather, ui-serif, serif;
   --font-mono: Roboto Mono, ui-monospace, monospace;
@@ -142,6 +144,7 @@
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-ring: var(--sidebar-ring);
 
+  --font-display: var(--font-display);
   --font-sans: var(--font-sans);
   --font-mono: var(--font-mono);
   --font-serif: var(--font-serif);
