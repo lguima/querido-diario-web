@@ -1,12 +1,14 @@
 ---
 import Head from "@components/Head.astro";
+
+const { ...rest } = Astro.props
 ---
 
 <!doctype html>
 <html lang={Astro.currentLocale}>
   <Head />
 
-  <body>
+  <body {...rest}>
     <slot />
   </body>
 </html>
