@@ -1,0 +1,59 @@
+---
+import ThemeSwitcher from '@components/atoms/ThemeSwitcher.astro'
+import LogoHorizontal from '@assets/logo-horizontal.svg';
+
+// import IconBell from '@components/atoms/IconBell.astro';
+import IconBellDot from '@components/atoms/IconBellDot.astro';
+---
+
+<nav
+  class="border-b fixed top-0 inset-x-0 z-50 transition-transform duration-300 ease-in-out translate-y-0"
+>
+  <div class="mx-auto h-14 w-full max-w-7xl px-5 lg:px-8 flex items-center justify-between relative z-50">
+    <a href="/" class="flex shrink-0 items-center gap-1">
+      <LogoHorizontal />
+    </a>
+
+     <!-- Desktop Menu -->
+    <div class="hidden lg:flex items-center gap-6 text-secondary">
+      <a
+        href="/sobre/"
+        class="inline-flex h-8 shrink-0 items-center justify-center gap-1.5 rounded-md px-3 whitespace-nowrap transition-all outline-none"
+      >
+        Dados
+      </a>
+      <a
+        href="/sobre/"
+        class="inline-flex h-8 shrink-0 items-center justify-center gap-1.5 rounded-md px-3 whitespace-nowrap transition-all outline-none"
+      >
+        Tecnologia
+      </a>
+      <a
+        href="/sobre/"
+        class="inline-flex h-8 shrink-0 items-center justify-center gap-1.5 rounded-md px-3 whitespace-nowrap transition-all outline-none"
+      >
+        Universidades
+      </a>
+
+      <a
+        href="/sobre/"
+        class="inline-flex h-8 shrink-0 items-center justify-center gap-1.5 rounded-md px-3 whitespace-nowrap transition-all outline-none"
+      >
+        Blog
+      </a>
+
+      <a
+        href="/sobre/"
+        class="inline-flex h-8 shrink-0 items-center justify-center gap-1.5 rounded-md px-3 whitespace-nowrap transition-all outline-none"
+      >
+        Sobre
+      </a>
+    </div>
+
+    <div class="flex items-center gap-2">
+      <!-- <IconBell class="size-5" /> -->
+      <IconBellDot class="size-5" dotClass="stroke-primary" />
+      <ThemeSwitcher />
+    </div>
+  </div>
+</nav>
