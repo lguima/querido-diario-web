@@ -1,0 +1,114 @@
+---
+import Separator from "@components/atoms/Separator.astro";
+import IconInstagram from "@components/atoms/IconInstagram.astro";
+import IconMastodon from "@components/atoms/IconMastodon.astro";
+import IconBluesky from "@components/atoms/IconBluesky.astro";
+import IconLinkedIn from "@components/atoms/IconLinkedIn.astro";
+import IconDiscord from "@components/atoms/IconDiscord.astro";
+import IconCreativeCommons from "@components/atoms/IconCreativeCommons.astro";
+import IconCreativeCommonsBy from "@components/atoms/IconCreativeCommonsBy.astro";
+---
+
+<footer class="">
+  <!-- <div class="bg-secondary">
+    <p class="text-secondary-foreground">
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+    </p>
+  </div> -->
+
+  <div class="bg-muted">
+    <div class="mx-auto flex max-w-7xl flex-col flex-wrap px-8 pb-8 pt-1">
+      <div class="p-3 flex flex-col-reverse gap-4 lg:flex-row lg:justify-between">
+        <nav class="text-sm">
+          <ul class="flex justify-center flex-wrap gap-x-12 gap-y-3">
+            <li class="text-center">
+              <a href="/politica-de-privacidade/" class="">Política de Privacidade</a>
+            </li>
+            <li class="text-center">
+              <a href="/termos-e-condicoes/" class="">Termos e Condições</a>
+            </li>
+            <li class="text-center">
+              <a href="#" class="">Preferências de Cookies</a>
+            </li>
+            <li class="text-center">
+              <a href="/contato/" class="">Contato</a>
+            </li>
+          </ul>
+        </nav>
+
+        <nav class="">
+          <ul class="flex justify-center flex-wrap gap-x-12 gap-y-3">
+            <li class="text-center">
+              <a
+                href="#"
+                title="Bluesky"
+                target="_blank"
+              >
+                <span class="sr-only">Bluesky</span>
+                <IconBluesky class="size-6 fill-secondary" />
+              </a>
+            </li>
+            <li class="text-center">
+              <a
+                href="#"
+                title="Mastodon"
+                target="_blank"
+              >
+                <span class="sr-only">Mastodon</span>
+                <IconMastodon class="size-6 fill-secondary" />
+              </a>
+            </li>
+            <li class="text-center">
+              <a
+                href="#"
+                title="Instagram"
+                target="_blank"
+              >
+                <span class="sr-only">Instagram</span>
+                <IconInstagram class="size-6 fill-secondary" />
+              </a>
+            </li>
+            <li class="text-center">
+              <a
+                href="#"
+                title="LinkedIn"
+                target="_blank"
+              >
+                <span class="sr-only">LinkedIn</span>
+                <IconLinkedIn  class="size-6 fill-secondary" />
+              </a>
+            </li>
+            <li class="text-center">
+              <a
+                href="#"
+                title="Discord"
+                target="_blank"
+              >
+                <span class="sr-only">Discord</span>
+                <IconDiscord  class="size-6 fill-secondary" />
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+
+      <Separator />
+
+      <div class="flex items-center gap-3 flex-col xs:flex-row justify-center pt-6">
+        <span class="flex gap-1">
+          <IconCreativeCommons class="size-6" />
+          <IconCreativeCommonsBy class="size-6" />
+        </span>
+
+        <div class="flex flex-col gap-1">
+          <p class="text-sm">
+            O conteúdo deste projeto é licenciado sob <a target="_blank" rel="noopener noreferrer" href="https://creativecommons.org/licenses/by/4.0/"><span class="hidden sm:inline">Creative Commons Atribuição 4.0 Internacional</span><span class="sm:hidden">CC BY 4.0</span></a>
+          </p>
+          <p class="text-xs">
+            Esta licença exige que aqueles que reutilizam o material deem crédito ao criador. Ela permite distribuir, remixar, adaptar e criar a partir do material em qualquer meio ou formato, inclusive para fins comerciais.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
