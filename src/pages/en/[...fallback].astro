@@ -1,0 +1,62 @@
+---
+import type { AstroInstance } from 'astro';
+
+export async function getStaticPaths() {
+  // 1. Grab root pt-br pages ONLY (exclude locale folders, [lang], blog, and 404)
+  const defaultPages = import.meta.glob<AstroInstance>([
+    '../*.astro',
+    '../**/*.astro',
+    '!../en/**',
+    '!../es/**',
+    '!../[[]lang[]]/**',
+    '!../blog/**',
+    '!../404.astro',
+  ]);
+
+  // 2. Grab existing EN pages so we don't generate conflicting routes
+  const existingEnPages = import.meta.glob<AstroInstance>([
+    './*.astro',
+    './**/*.astro',
+    '!./[[...fallback]].astro',
+  ]);
+
+  // Normalize existing EN routes (e.g., "./about.astro" -> "about", "./index.astro" -> "")
+  const existingRoutes = new Set(
+    Object.keys(existingEnPages).map((filePath) =>
+      filePath
+        .replace(/^\.\//, '')
+        .replace(/\.astro$/, '')
+        .replace(/\/?index$/, '')
+    )
+  );
+
+  const paths = [];
+
+  for (const [filePath, resolver] of Object.entries(defaultPages)) {
+    const route = filePath
+      .replace(/^\.\.\//, '')
+      .replace(/\.astro$/, '')
+      .replace(/\/?index$/, '');
+
+    // Skip if src/pages/en/ already has this page
+    if (existingRoutes.has(route)) continue;
+
+    const pageModule = await resolver();
+
+    paths.push({
+      params: { fallback: route || undefined },
+      props: { PageComponent: pageModule.default },
+    });
+  }
+
+  return paths;
+}
+
+const { PageComponent } = Astro.props;
+---
+
+<div class="fallback-notice">
+  This page is not available in English yet. Showing the Portuguese version.
+</div>
+
+<PageComponent />
