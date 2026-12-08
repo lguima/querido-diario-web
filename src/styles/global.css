@@ -3,8 +3,8 @@
 @import "basecoat-css/rhea";
 
 @import '@fontsource-variable/baloo-2'; /* Supports weights 400–800 */
-@import '@fontsource-variable/roboto'; /* Supports weights 100-900 */
-@import '@fontsource-variable/merriweather'; /* Supports weights 300-900 */
+@import '@fontsource/lato'; /* Supports default face */
+@import '@fontsource-variable/lora'; /* Supports weights 300-900 */
 @import '@fontsource-variable/roboto-mono'; /* Supports weights 100-700 */
 
 @import "./theme.css";
