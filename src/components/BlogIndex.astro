@@ -1,0 +1,59 @@
+---
+import { getCollection } from 'astro:content';
+import Main from "@layouts/Main.astro";
+
+interface Props {
+  lang?: 'pt-br' | 'en' | 'es';
+}
+
+const { lang = 'pt-br' } = Astro.props;
+const allPosts = await getCollection('blog');
+const secondaryLocales = ['en', 'es'];
+
+// 1. Get all root (pt-br) posts as the base list
+const defaultPosts = allPosts.filter(
+  (post) => !secondaryLocales.some((loc) => post.id.startsWith(`${loc}/`))
+);
+
+// 2. Map each post to the requested locale (with fallback to pt-br)
+const localizedPosts = defaultPosts.map((defaultPost) => {
+  if (lang === 'pt-br') {
+    return {
+      post: defaultPost,
+      href: `/blog/${defaultPost.id}`,
+      isFallback: false,
+    };
+  }
+
+  const translatedPost = allPosts.find(
+    (p) => p.id === `${lang}/${defaultPost.id}`
+  );
+
+  return {
+    post: translatedPost || defaultPost,
+    href: `/${lang}/blog/${defaultPost.id}`,
+    isFallback: !translatedPost,
+  };
+});
+
+// UI translations for the index page itself
+const ui = {
+  'pt-br': { heading: 'Blog', fallbackBadge: '' },
+  'en': { heading: 'Blog', fallbackBadge: '(Portuguese)' },
+  'es': { heading: 'Blog', fallbackBadge: '(Portugués)' },
+}[lang];
+---
+
+<Main>
+  <h1 class="text-4xl font-display font-bold mt-8">{ui.heading}</h1>
+  <ul>
+    {localizedPosts.map(({ post, href, isFallback }) => (
+      <li>
+        <a href={href}>
+          {post.data.title}
+          {isFallback && <span> {ui.fallbackBadge}</span>}
+        </a>
+      </li>
+    ))}
+  </ul>
+</Main>
