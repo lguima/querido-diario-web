@@ -1,0 +1,17 @@
+---
+import Base from './Base.astro'
+import Header from '@components/organisms/Header.astro';
+import Footer from '@components/organisms/Footer.astro';
+---
+
+<Base class="flex min-h-screen flex-col">
+  <!-- <slot name="structured-data" slot="structured-data" /> -->
+
+  <Header />
+
+  <main class="mx-auto max-w-7xl overflow-x-hidden px-5 pt-18 pb-5 lg:pb-8 lg:px-8 grow ">
+    <slot />
+  </main>
+
+  <Footer />
+</Base>
