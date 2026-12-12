@@ -13,8 +13,8 @@
   --secondary-foreground: oklch(1.0000 0.0000 0.00);
   --muted: oklch(0.8943 0.0159 2.71);
   --muted-foreground: oklch(0.4419 0.1268 299.28);
-  --accent: oklch(0.9785 0.0801 105.50);
-  --accent-foreground: oklch(0.2430 0.0732 313.45);
+  --accent: oklch(0.93 0.035 300);
+  --accent-foreground: oklch(0.28 0.065 300);
   --destructive: oklch(0.5873 0.1977 25.17);
   --destructive-foreground: oklch(1.0000 0.0000 0.00);
   --border: oklch(0.8431 0.0217 355.32);
@@ -29,8 +29,8 @@
   --sidebar-foreground: oklch(0.9419 0.0109 17.35);
   --sidebar-primary: oklch(0.7395 0.1828 55.13);
   --sidebar-primary-foreground: oklch(1.0000 0.0000 0.00);
-  --sidebar-accent: oklch(0.2822 0.0681 313.06);
-  --sidebar-accent-foreground: oklch(1.0000 0.0000 0.00);
+  --sidebar-accent: oklch(0.93 0.035 300);
+  --sidebar-accent-foreground: oklch(0.28 0.065 300);
   --sidebar-border: oklch(0.3459 0.0792 311.82);
   --sidebar-ring: oklch(0.6294 0.1823 296.69);
   --font-display: "Baloo 2 Variable", sans-serif;
@@ -69,8 +69,8 @@
   --secondary-foreground: oklch(1.0000 0.0000 0.00);
   --muted: oklch(0.2822 0.0681 313.06);
   --muted-foreground: oklch(0.8073 0.0493 308.42);
-  --accent: oklch(0.6294 0.1823 296.69);
-  --accent-foreground: oklch(1.0000 0.0000 0.00);
+  --accent: oklch(0.32 0.045 300);
+  --accent-foreground: oklch(0.96 0.02 300);
   --destructive: oklch(0.6256 0.1933 23.03);
   --destructive-foreground: oklch(1.0000 0.0000 0.00);
   --border: oklch(0.3564 0.0834 310.87);
@@ -85,8 +85,8 @@
   --sidebar-foreground: oklch(0.9419 0.0109 17.35);
   --sidebar-primary: oklch(0.7395 0.1828 55.13);
   --sidebar-primary-foreground: oklch(1.0000 0.0000 0.00);
-  --sidebar-accent: oklch(0.2822 0.0681 313.06);
-  --sidebar-accent-foreground: oklch(1.0000 0.0000 0.00);
+  --sidebar-accent: oklch(0.32 0.045 300);
+  --sidebar-accent-foreground: oklch(0.96 0.02 300);
   --sidebar-border: oklch(0.3564 0.0834 310.87);
   --sidebar-ring: oklch(0.6294 0.1823 296.69);
   --font-display: "Baloo 2 Variable", sans-serif;
