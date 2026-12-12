@@ -59,15 +59,15 @@
 .dark {
   --background: oklch(0.2430 0.0732 313.45);
   --foreground: oklch(0.9419 0.0109 17.35);
-  --card: oklch(0.2822 0.0681 313.06);
+  --card: oklch(0.3100 0.0650 313.06);
   --card-foreground: oklch(0.9419 0.0109 17.35);
-  --popover: oklch(0.2810 0.0654 297.40);
+  --popover: oklch(0.3400 0.0600 297.40);
   --popover-foreground: oklch(0.9419 0.0109 17.35);
   --primary: oklch(0.7395 0.1828 55.13);
   --primary-foreground: oklch(0.2430 0.0732 313.45);
   --secondary: oklch(0.5500 0.1400 299.28);
   --secondary-foreground: oklch(1.0000 0.0000 0.00);
-  --muted: oklch(0.2822 0.0681 313.06);
+  --muted: oklch(0.2900 0.0500 313.06);
   --muted-foreground: oklch(0.8073 0.0493 308.42);
   --accent: oklch(0.32 0.045 300);
   --accent-foreground: oklch(0.96 0.02 300);
@@ -89,15 +89,6 @@
   --sidebar-accent-foreground: oklch(0.96 0.02 300);
   --sidebar-border: oklch(0.3564 0.0834 310.87);
   --sidebar-ring: oklch(0.6294 0.1823 296.69);
-  --font-display: "Baloo 2 Variable", sans-serif;
-  --font-sans: Lato, ui-sans-serif, sans-serif, system-ui;
-  --font-serif: "Lora Variable", ui-serif, serif;
-  --font-mono: "Roboto Mono Variable", ui-monospace, monospace;
-  --radius: 0.4rem;
-  --shadow-x: 0px;
-  --shadow-y: 2px;
-  --shadow-blur: 4px;
-  --shadow-spread: 0px;
   --shadow-opacity: 0.2;
   --shadow-color: #000000;
   --shadow-2xs: 0px 2px 4px 0px hsl(0 0% 0% / 0.10);
