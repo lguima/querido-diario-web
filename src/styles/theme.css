@@ -90,7 +90,6 @@
   --sidebar-border: oklch(0.3564 0.0834 310.87);
   --sidebar-ring: oklch(0.6294 0.1823 296.69);
   --shadow-opacity: 0.2;
-  --shadow-color: #000000;
   --shadow-2xs: 0px 2px 4px 0px hsl(0 0% 0% / 0.10);
   --shadow-xs: 0px 2px 4px 0px hsl(0 0% 0% / 0.10);
   --shadow-sm: 0px 2px 4px 0px hsl(0 0% 0% / 0.20), 0px 1px 2px -1px hsl(0 0% 0% / 0.20);
